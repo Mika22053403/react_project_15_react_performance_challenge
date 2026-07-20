@@ -1,0 +1,15 @@
+.dashboard {
+  display: grid;
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  .dashboard {
+    grid-template-columns: repeat(2, 1fr);
+    align-items: start;
+  }
+
+  .dashboard > :last-child {
+    grid-column: 1 / -1;
+  }
+}
